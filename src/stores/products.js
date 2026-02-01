@@ -29,7 +29,7 @@ export const useProductsStore = defineStore('products', {
     },
     getters: {
         product: function(state) {
-            state.products 
+            return state.products['iphone'].title
         }
     }
 });
